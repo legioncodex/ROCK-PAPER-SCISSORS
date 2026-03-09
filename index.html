@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Rock, Paper, Scissors, Lizard, Spock</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <img src="/images/logo-bonus.svg" alt="" />
+      </div>
+      <div class="score-box">
+        <div class="score-label">Score</div>
+        <div class="score-value" id="score">0</div>
+      </div>
+    </header>
+
+    <!-- Game Container -->
+    <main class="game-container">
+      <!-- Choices View -->
+      <div class="choices" id="choicesView">
+        <!-- SVG Pentagon Background -->
+        <img src="/images/bg-pentagon.svg" class="pentagon" alt="" />
+
+        <button
+          class="choice-btn scissors"
+          data-choice="scissors"
+          aria-label="Scissors"
+        >
+          <img src="./images/icon-scissors.svg" alt="Scissors" />
+        </button>
+
+        <button class="choice-btn spock" data-choice="spock" aria-label="Spock">
+          <img src="./images/icon-spock.svg" alt="Spock" />
+        </button>
+
+        <button class="choice-btn paper" data-choice="paper" aria-label="Paper">
+          <img src="./images/icon-paper.svg" alt="Paper" />
+        </button>
+
+        <button
+          class="choice-btn lizard"
+          data-choice="lizard"
+          aria-label="Lizard"
+        >
+          <img src="./images/icon-lizard.svg" alt="Lizard" />
+        </button>
+
+        <button class="choice-btn rock" data-choice="rock" aria-label="Rock">
+          <img src="./images/icon-rock.svg" alt="Rock" />
+        </button>
+      </div>
+
+      <!-- Results View -->
+      <div class="results" id="resultsView">
+        <div class="result-side">
+          <div class="result-circle" id="playerChoice">
+            <div id="playerIcon"></div>
+          </div>
+          <p class="result-label">You Picked</p>
+        </div>
+
+        <div class="result-text-container">
+          <h2 class="result-text" id="resultText">You Win</h2>
+          <button class="play-again" id="playAgain">Play Again</button>
+        </div>
+
+        <div class="result-side">
+          <div class="result-circle empty" id="houseChoice">
+            <div id="houseIcon" style="display: none"></div>
+          </div>
+          <p class="result-label">The House Picked</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Rules Button -->
+    <button class="rules-btn" id="rulesBtn">Rules</button>
+
+    <!-- Rules Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal">
+        <div class="modal-header">
+          <h2 class="modal-title">Rules</h2>
+          <button class="close-btn" id="closeBtn" aria-label="Close rules">
+            <svg width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M15.014.3l-4.98 4.98L5.054.3 4.35 1.007 9.33 5.987 4.35 10.967l.704.704 4.98-4.98 4.98 4.98.704-.704-4.98-4.98 4.98-4.98z"
+                fill="#3B4262"
+                fill-rule="evenodd"
+              />
+            </svg>
+          </button>
+        </div>
+        <img src="/images/image-rules-bonus.svg" alt="Rules of the game" />
+      </div>
+    </div>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Your Name Here</a>.
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
